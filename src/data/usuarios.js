@@ -24,7 +24,7 @@ export const usuariosIniciais = [
     cnpj: '12.345.678/0001-90',
     endereco: 'Rua das Tecnologias, 100 — São Paulo/SP',
     perfil: 'Funcionário',
-    usuario: 'ana',
+    usuario: 'gui',
     senha: '1234',
   },
   {
@@ -35,7 +35,7 @@ export const usuariosIniciais = [
     cnpj: '98.765.432/0002-11',
     endereco: 'Av. Brasil, 500 — Rio de Janeiro/RJ',
     perfil: 'Usuário',
-    usuario: 'pedro',
+    usuario: 'matheus',
     senha: '1234',
   },
 ]
