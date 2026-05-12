@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react'
 import { produtosIniciais, movimentacoesIniciais } from './data/produtos'
-import { usuariosIniciais } from './data/usuarios'
+import { mesclarUsuariosSalvosComArquivo } from './data/usuarios'
 import { empresasIniciais } from './data/empresas'
 import { fornecedoresIniciais } from './data/fornecedores'
 import { perfilPodeAcessar } from './utils/permissoes'
@@ -54,7 +54,9 @@ function App() {
     (salvo?.produtos || produtosIniciais).map(normalizarProduto)
   )
   const [movimentacoes, setMovimentacoes] = useState(salvo?.movimentacoes || movimentacoesIniciais)
-  const [usuarios, setUsuarios] = useState(salvo?.usuarios || usuariosIniciais)
+  const [usuarios, setUsuarios] = useState(() =>
+    mesclarUsuariosSalvosComArquivo(salvo?.usuarios)
+  )
   const [empresas, setEmpresas] = useState(salvo?.empresas || empresasIniciais)
   const [fornecedores, setFornecedores] = useState(salvo?.fornecedores || fornecedoresIniciais)
   const [solicitacoes, setSolicitacoes] = useState(salvo?.solicitacoes || [])
@@ -116,6 +118,27 @@ function App() {
       setPaginaAtiva('dashboard')
     }
   }, [usuario, paginaAtiva])
+
+  useEffect(() => {
+    setUsuario((sessao) => {
+      if (!sessao) return sessao
+      const naLista = usuarios.find((u) => u.id === sessao.id)
+      if (!naLista) return sessao
+      if (
+        naLista.nome === sessao.nome &&
+        naLista.perfil === sessao.perfil &&
+        naLista.usuario === sessao.usuario &&
+        naLista.empresa === sessao.empresa &&
+        naLista.telefone === sessao.telefone &&
+        naLista.cnpj === sessao.cnpj &&
+        naLista.endereco === sessao.endereco &&
+        naLista.senha === sessao.senha
+      ) {
+        return sessao
+      }
+      return naLista
+    })
+  }, [usuarios])
 
   if (!usuario) {
     return <Login usuarios={usuarios} onLogin={handleLogin} />

@@ -1,12 +1,14 @@
 .login-wrapper {
   display: flex;
   min-height: 100vh;
+  min-height: 100dvh;
 }
 
 .login-left {
   flex: 1;
   position: relative;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -146,6 +148,9 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  max-height: min(40vh, 320px);
+  overflow-y: auto;
+  padding-right: 4px;
 }
 
 .demo-btn {

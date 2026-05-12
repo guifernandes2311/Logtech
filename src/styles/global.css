@@ -34,12 +34,17 @@
   --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
 }
 
+html {
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Inter', sans-serif;
   background-color: var(--bg-main);
   color: var(--text-primary);
   font-size: 14px;
   line-height: 1.5;
+  overflow-x: hidden;
 }
 
 button {
@@ -57,13 +62,17 @@ input, select {
 .layout {
   display: flex;
   min-height: 100vh;
+  min-height: 100dvh;
 }
 
 .main-content {
   flex: 1;
+  min-width: 0;
+  width: calc(100% - var(--sidebar-width));
   margin-left: var(--sidebar-width);
   padding: 28px;
-  max-width: 1200px;
+  max-width: min(1200px, 100%);
+  box-sizing: border-box;
 }
 
 .page-title {
@@ -145,8 +154,29 @@ input, select {
   font-size: 12px !important;
 }
 
+@media (max-width: 1100px) {
+  :root {
+    --sidebar-width: 220px;
+  }
+
+  .main-content {
+    padding: 22px 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --sidebar-width: 200px;
+  }
+
+  .page-title {
+    font-size: 20px;
+  }
+}
+
 @media (max-width: 768px) {
   .main-content {
+    width: 100%;
     margin-left: 0;
     padding: 16px;
   }

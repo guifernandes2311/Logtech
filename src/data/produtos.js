@@ -20,9 +20,9 @@ export const produtosIniciais = [
 export const unidades = ['Matriz', 'Filial A', 'Filial B']
 
 export const movimentacoesIniciais = [
-  { id: 'NF-0001', tipo: 'entrada',       produto: 'Cabo de Rede Cat6',  quantidade: 50,  unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Carlos Silva',  data: '08/05/2026', hora: '09:15', observacao: 'Reposição mensal' },
-  { id: 'NF-0002', tipo: 'saida',         produto: 'Switch 24 Portas',   quantidade: 2,   unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Ana Rodrigues', data: '08/05/2026', hora: '10:30', observacao: 'Instalação sala de reunião' },
-  { id: 'NF-0003', tipo: 'transferencia', produto: 'Teclado USB',        quantidade: 5,   unidade: 'Filial A', unidadeDestino: 'Filial B', usuario: 'Carlos Silva',  data: '09/05/2026', hora: '14:00', observacao: '' },
-  { id: 'NF-0004', tipo: 'saida',         produto: 'Roteador Wi-Fi',     quantidade: 1,   unidade: 'Filial A', unidadeDestino: null,      usuario: 'Pedro Costa',   data: '09/05/2026', hora: '16:45', observacao: 'Substituição de equipamento' },
-  { id: 'NF-0005', tipo: 'entrada',       produto: 'Monitor 24"',        quantidade: 10,  unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Ana Rodrigues', data: '10/05/2026', hora: '08:00', observacao: 'Compra novo lote' },
+  { id: 'NF-0001', tipo: 'entrada',       produto: 'Cabo de Rede Cat6',  quantidade: 50,  unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Gustavo Pinto',  data: '08/05/2026', hora: '09:15', observacao: 'Reposição mensal' },
+  { id: 'NF-0002', tipo: 'saida',         produto: 'Switch 24 Portas',   quantidade: 2,   unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Guilherme Oliveira', data: '08/05/2026', hora: '10:30', observacao: 'Instalação sala de reunião' },
+  { id: 'NF-0003', tipo: 'transferencia', produto: 'Teclado USB',        quantidade: 5,   unidade: 'Filial A', unidadeDestino: 'Filial B', usuario: 'Gustavo Pinto',  data: '09/05/2026', hora: '14:00', observacao: '' },
+  { id: 'NF-0004', tipo: 'saida',         produto: 'Roteador Wi-Fi',     quantidade: 1,   unidade: 'Filial A', unidadeDestino: null,      usuario: 'Matheus Fernando',   data: '09/05/2026', hora: '16:45', observacao: 'Substituição de equipamento' },
+  { id: 'NF-0005', tipo: 'entrada',       produto: 'Monitor 24"',        quantidade: 10,  unidade: 'Matriz',   unidadeDestino: null,      usuario: 'Guilherme Oliveira', data: '10/05/2026', hora: '08:00', observacao: 'Compra novo lote' },
 ]
