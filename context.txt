@@ -1,0 +1,67 @@
+PROJETO: LOGTECH
+
+OBJETIVO:
+Protótipo funcional acadêmico de sistema de controle de estoque.
+
+STACK:
+
+* React
+* Vite
+* JavaScript
+* CSS simples/moderno
+
+NÃO USAR:
+
+* TypeScript
+* Redux
+* Next.js
+* Firebase
+* Backend
+* APIs externas
+* Tailwind complexo
+* Styled-components
+* Arquitetura complexa
+* Pastas excessivas
+* Hooks avançados
+* Bibliotecas desnecessárias
+
+OBJETIVO VISUAL:
+Sistema empresarial moderno, limpo e profissional.
+
+ESTILO DE CÓDIGO:
+
+* Código simples
+* Fácil de explicar
+* Fácil manutenção
+* Componentes pequenos
+* Nomes claros
+* Estrutura organizada
+* Sem overengineering
+
+FUNCIONALIDADES:
+
+* Dashboard
+* Controle de estoque
+* Adicionar/remover itens
+* Alertas de estoque baixo
+* Transferência entre unidades
+* Simulação funcional apenas frontend
+
+REGRAS:
+
+* Sempre priorizar simplicidade
+* Evitar arquivos desnecessários
+* Não criar sistemas complexos
+* Não inventar backend
+* Não usar bibliotecas sem necessidade
+* Manter aparência profissional
+* Explicar mudanças importantes no código
+
+ESTRUTURA DESEJADA:
+src/
+components/
+pages/
+data/
+styles/
+
+O projeto deve parecer feito por um estudante que entende React intermediário.

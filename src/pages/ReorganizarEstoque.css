@@ -1,0 +1,24 @@
+.reorganizar-card {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.reorganizar-input {
+  width: 100%;
+  max-width: 220px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 13px;
+  background: #f8fafc;
+}
+
+.reorganizar-input:focus {
+  border-color: var(--blue);
+  background: #fff;
+}
+
+.reorganizar-btn {
+  margin-top: 4px;
+}

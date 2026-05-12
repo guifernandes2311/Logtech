@@ -1,0 +1,77 @@
+.estoque-filtros {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.estoque-busca {
+  flex: 1;
+  min-width: 200px;
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 13.5px;
+  background: #f8fafc;
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+}
+
+.estoque-busca:focus {
+  border-color: var(--blue);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.08);
+}
+
+.estoque-filtro-unidade {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 12.5px;
+  font-weight: 500;
+  background: #f1f5f9;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+}
+
+.filtro-btn:hover {
+  background: #e2e8f0;
+  color: var(--text-primary);
+}
+
+.filtro-btn.ativo {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+
+.estoque-tabela-card {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.tabela-id {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.tabela-vazia {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 40px !important;
+}
+
+.estoque-total {
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding: 0 4px;
+}

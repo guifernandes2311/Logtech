@@ -1,0 +1,30 @@
+.usuarios-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.usuarios-header .page-title,
+.usuarios-header .page-subtitle {
+  margin-bottom: 0;
+}
+
+.form-titulo {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.usuarios-tabela-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.badge-secondary {
+  background: #f1f5f9;
+  color: #475569;
+}

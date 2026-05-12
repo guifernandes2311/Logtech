@@ -1,0 +1,42 @@
+.permissoes-card {
+  padding: 0;
+  overflow: auto;
+}
+
+.permissoes-tabela th,
+.permissoes-tabela td {
+  vertical-align: top;
+}
+
+.permissoes-th-perfil {
+  text-align: center;
+  min-width: 100px;
+}
+
+.permissoes-nome {
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 13px;
+}
+
+.permissoes-desc {
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+.permissoes-celula {
+  text-align: center;
+}
+
+.permissoes-sim {
+  color: var(--green);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.permissoes-nao {
+  color: #cbd5e1;
+  font-size: 16px;
+}
